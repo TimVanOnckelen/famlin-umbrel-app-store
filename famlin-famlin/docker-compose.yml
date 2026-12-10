@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/timvanonckelen/famlin:0.11.0@sha256:605a93b03474053d3384bbbdb5e266e5d35ea0139ac2b5149c6eb9f274a4a179
+    image: ghcr.io/timvanonckelen/famlin:0.12.0@sha256:aef310b4f302a3db9ede1fd94cbfb35dccf820e2d1eebe0f4576578155197df0
     # Same uid as the image's own "node" user and as Umbrel's app data owner.
     user: "1000:1000"
     restart: on-failure
